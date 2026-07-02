@@ -1,0 +1,33 @@
+.app {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 20px;
+}
+
+.playlist-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 15px auto;
+  width: 350px;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 6px 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #0056b3;
+}

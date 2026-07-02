@@ -1,0 +1,30 @@
+.app {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 20px;
+}
+
+.counter-card,
+.cart-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 15px auto;
+  width: 250px;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
